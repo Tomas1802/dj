@@ -1,0 +1,5 @@
+/target
+/Music
+__pycache__/
+shopping_list.html
+*.csv

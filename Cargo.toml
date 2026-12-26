@@ -1,0 +1,14 @@
+[package]
+name = "dj"
+version = "0.1.0"
+edition = "2024"
+description = "Two-deck DJ app with tempo and key detection, route planning and auto-mix"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/Tomas1802/dj"
+
+[dependencies]
+cpal = "0.18.2"
+eframe = { version = "0.38.0", features = ["persistence"] }
+midir = "0.11.2"
+rfd = "0.18.0"
+symphonia = { version = "0.6.1", features = ["all"] }
